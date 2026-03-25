@@ -1,0 +1,7 @@
+crewai
+langchain
+python-dotenv
+requests
+pymupdf
+python-docx
+Also add -u flag (unbuffered) so output streams immediately
